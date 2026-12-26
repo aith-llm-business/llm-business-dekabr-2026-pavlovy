@@ -1,0 +1,4 @@
+﻿model;runs;calls;responses;technical_errors;solved;unsolved;missing_cost;known_cost_usd;total_cost_usd;variable_cost_per_solved_usd
+amazon/nova-micro-v1;30;30;30;0;21;9;0;0.001345505;0.001345505;0.000064071667
+amazon/nova-lite-v1;30;30;30;0;27;3;0;0.00188322;0.00188322;0.000069748889
+openai/gpt-oss-20b;30;30;30;0;25;5;0;0.00308462;0.00308462;0.000123384800

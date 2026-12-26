@@ -1,0 +1,5 @@
+# Версии из журнала эксперимента; matplotlib нужен только для графика.
+openai==3.76.1
+python-dotenv==1.2.5
+openpyxl==3.1.5
+matplotlib>=3.8,<4
