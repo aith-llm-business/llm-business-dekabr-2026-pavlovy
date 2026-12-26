@@ -1,0 +1,6 @@
+﻿model;provider;runs
+amazon/nova-micro-v1;Amazon Bedrock;30
+amazon/nova-lite-v1;Amazon Bedrock;30
+openai/gpt-oss-20b;Groq;9
+openai/gpt-oss-20b;CoreWeave;20
+openai/gpt-oss-20b;PrimeIntellect;1
